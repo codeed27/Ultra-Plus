@@ -1,0 +1,380 @@
+
+.music-page {
+  min-height: 100vh;
+  background: #080d20;
+  color: #f4f6ff;
+  font-family: Arial, sans-serif;
+}
+
+.music-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  border-bottom: 1px solid #26365c;
+  background: #0c142b;
+}
+
+.music-logo {
+  color: #65caff;
+  font-size: 20px;
+  font-weight: 900;
+  text-decoration: none;
+  letter-spacing: 2px;
+}
+
+.music-home-link {
+  color: #dce5ff;
+  text-decoration: none;
+}
+
+.music-hero {
+  text-align: center;
+  padding: 85px 20px 75px;
+  background:
+    radial-gradient(ellipse at top, #164c9b 0%, transparent 60%),
+    linear-gradient(135deg, #101b3e, #080d20);
+}
+
+.music-tag {
+  display: inline-block;
+  padding: 9px 17px;
+  border: 1px solid #51c5ff;
+  border-radius: 30px;
+  color: #72d4ff;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.music-hero h1 {
+  font-size: clamp(42px, 8vw, 85px);
+  font-weight: 900;
+  margin: 25px 0;
+  letter-spacing: 3px;
+}
+
+.music-hero h1 span {
+  color: #45c9ff;
+}
+
+.music-hero > p {
+  max-width: 550px;
+  margin: auto;
+  color: #c2cee8;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.music-total {
+  display: flex;
+  flex-direction: column;
+  margin-top: 35px;
+  gap: 5px;
+}
+
+.music-total strong {
+  color: #66d4ff;
+  font-size: 42px;
+}
+
+.music-total span {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #aebcdb;
+}
+
+.music-content {
+  max-width: 1200px;
+  padding: 65px 25px;
+  margin: auto;
+}
+
+.music-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.music-small-title {
+  color: #56caff;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.music-heading h2 {
+  font-size: 35px;
+  margin: 10px 0;
+}
+
+.music-heading p {
+  color: #9eaccb;
+}
+
+.music-note {
+  font-size: 65px;
+  color: #4ecbff;
+}
+
+.music-controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.music-controls input,
+.music-controls select {
+  padding: 15px;
+  background: #111d3a;
+  color: white;
+  border: 1px solid #30476e;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+}
+
+.music-controls input {
+  flex: 1;
+  min-width: 0;
+}
+
+.music-controls input:focus,
+.music-controls select:focus {
+  border-color: #4ccaff;
+}
+
+.music-controls select option {
+  background: #111d3a;
+}
+
+.music-results {
+  color: #8294b8;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.song-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.song-card {
+  background: linear-gradient(145deg, #152343, #10172e);
+  border: 1px solid #293b60;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.song-card:hover {
+  transform: translateY(-7px);
+  border-color: #4ccaff;
+  box-shadow: 0 12px 35px #1687ff22;
+}
+
+.song-top {
+  display: flex;
+  justify-content: space-between;
+  padding: 17px 18px 0;
+}
+
+.song-number {
+  color: #53caff;
+  font-weight: bold;
+}
+
+.song-season {
+  color: #bdc9e4;
+  font-size: 12px;
+  background: #26385e;
+  padding: 6px 10px;
+  border-radius: 20px;
+}
+
+.song-art {
+  margin: 18px;
+  height: 145px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background:
+    radial-gradient(circle at 70% 30%, #a33bff88, transparent 30%),
+    linear-gradient(135deg, #1252a0, #10162e 70%);
+  border: 1px solid #347bc4;
+}
+
+.song-art span {
+  color: #73d9ff;
+  font-size: 55px;
+}
+
+.song-art small {
+  letter-spacing: 3px;
+  color: #d4eaff;
+  font-size: 10px;
+}
+
+.song-info {
+  padding: 0 20px 22px;
+}
+
+.song-type {
+  color: #55caff;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.song-info h3 {
+  font-size: 23px;
+  margin: 10px 0 5px;
+}
+
+.song-info p {
+  color: #9eafd0;
+  margin: 5px 0;
+  font-size: 13px;
+}
+
+.song-info .song-artist {
+  color: #d9e6ff;
+  margin-top: 12px;
+}
+
+.youtube-button {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  padding: 13px;
+  background: linear-gradient(90deg, #1269c9, #344ed0);
+  border-radius: 9px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.youtube-button:hover {
+  background: linear-gradient(90deg, #168ce8, #6858ef);
+}
+
+.youtube-button span {
+  margin-right: 7px;
+}
+
+.no-songs {
+  text-align: center;
+  padding: 70px 15px;
+  color: #aab9d7;
+}
+
+.no-songs span {
+  font-size: 50px;
+  color: #55caff;
+}
+
+.music-footer {
+  text-align: center;
+  padding: 45px 20px;
+  background: #0d1730;
+  border-top: 1px solid #26365c;
+}
+
+.music-footer h2 {
+  color: #55caff;
+  letter-spacing: 5px;
+}
+
+.music-footer p {
+  color: #aab9d7;
+}
+
+.music-footer a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #65caff;
+  text-decoration: none;
+}
+
+@media (max-width: 850px) {
+  .song-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .music-navbar {
+    padding: 18px;
+  }
+
+  .music-logo {
+    font-size: 15px;
+  }
+
+  .music-home-link {
+    font-size: 13px;
+  }
+
+  .music-hero {
+    padding: 65px 15px;
+  }
+
+  .music-heading h2 {
+    font-size: 27px;
+  }
+
+  .music-controls {
+    flex-direction: column;
+  }
+
+  .song-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .music-content {
+    padding: 45px 16px;
+  }
+}
+.youtube-player {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-top: 18px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #000;
+}
+
+.youtube-player iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+.youtube-playlist {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  text-align: center;
+  background: #101b35;
+  border: 1px solid #287bff;
+  border-radius: 18px;
+  color: white;
+}
+
+.youtube-playlist h2 {
+  color: #55aaff;
+  margin-bottom: 10px;
+}
+
+.youtube-playlist p {
+  color: #c5d5ef;
+  margin-bottom: 20px;
+}
+
+.youtube-playlist iframe {
+  border: none;
+  border-radius: 12px;
+}

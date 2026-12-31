@@ -1,8 +1,6 @@
-
 import { useState } from "react";
 import "../Music.css";
 import { openingSongs } from "../data/songs";
-
 
 function Music() {
   const [search, setSearch] = useState("");
@@ -11,13 +9,7 @@ function Music() {
   const seasons = [
     "All",
     "Season 1",
-    "Season 2",
-    "Season 3",
-    "Season 4",
-    "Season 5",
-    "Season 6",
-    "Season 7",
-    "Final Season",
+    "Fan Made",
   ];
 
   const filteredSongs = openingSongs.filter((song) => {
@@ -34,6 +26,7 @@ function Music() {
 
   return (
     <div className="music-page">
+
       <nav className="music-navbar">
         <a href="/" className="music-logo">HERO ARCHIVE</a>
         <a href="/" className="music-home-link">← Back to Home</a>
@@ -58,16 +51,19 @@ function Music() {
       </header>
 
       <main className="music-content">
+
         <div className="music-heading">
           <div>
             <span className="music-small-title">THE COLLECTION</span>
             <h2>Opening Collection</h2>
             <p>Find the music behind every hero's journey.</p>
           </div>
+
           <span className="music-note">♫</span>
         </div>
 
         <div className="music-controls">
+
           <input
             type="text"
             placeholder="Search songs, artists or seasons..."
@@ -81,37 +77,46 @@ function Music() {
           >
             {seasons.map((season) => (
               <option key={season} value={season}>
-                {season === "All" ? "All Seasons" : season}
+                {season === "All" ? "All Collections" : season}
               </option>
             ))}
           </select>
+
         </div>
 
         <div className="music-results">
           Showing {filteredSongs.length} of {openingSongs.length} songs
         </div>
-<div className="youtube-playlist">
-  <h2>🎵 Listen to the MHA Openings</h2>
-  <p>Every opening theme in one place.</p>
 
-  <iframe
-    width="100%"
-    height="380"
-    src="https://www.youtube.com/embed/videoseries?list=PLwFnDkRFHYDKTMmNuq85UwRiO7NDkehsP"
-    title="My Hero Academia Opening Songs Playlist"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    referrerPolicy="strict-origin-when-cross-origin"
-    allowFullScreen
-  ></iframe>
-</div>
+        <div className="youtube-playlist">
+          <h2>🎵 Listen to the MHA Openings</h2>
+          <p>Every opening theme in one place.</p>
+
+          <iframe
+            width="100%"
+            height="380"
+            src="https://www.youtube.com/embed/videoseries?list=PLwFnDkRFHYDKTMmNuq85UwRiO7NDkehsP"
+            title="My Hero Academia Opening Songs Playlist"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          ></iframe>
+        </div>
+
         <div className="song-grid">
+
           {filteredSongs.map((song, index) => (
+
             <article className="song-card" key={song.title}>
+
               <div className="song-top">
                 <span className="song-number">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <span className="song-season">{song.season}</span>
+
+                <span className="song-season">
+                  {song.season}
+                </span>
               </div>
 
               <div className="song-art">
@@ -120,23 +125,25 @@ function Music() {
               </div>
 
               <div className="song-info">
-                <span className="song-type">{song.number}</span>
-                <h3>{song.title}</h3>
-                <p>{song.japanese}</p>
-                <p className="song-artist">{song.artist}</p>
 
-                <div className="youtube-player">
-  <iframe
-  width="100%"
-  height="250"
-  src="https://www.youtube.com/embed/videoseries?list=PLwFnDkRFHYDKTMmNuq85UwRiO7NDkehsP"
-  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-  allowFullScreen
-></iframe>
-</div>
+                <span className="song-type">
+                  {song.number}
+                </span>
+
+                <h3>{song.title}</h3>
+
+                <p>{song.japanese}</p>
+
+                <p className="song-artist">
+                  {song.artist}
+                </p>
+
               </div>
+
             </article>
+
           ))}
+
         </div>
 
         {filteredSongs.length === 0 && (
@@ -146,6 +153,7 @@ function Music() {
             <p>Try another song title, artist or season.</p>
           </div>
         )}
+
       </main>
 
       <footer className="music-footer">
@@ -153,6 +161,7 @@ function Music() {
         <p>Made for the love of My Hero Academia.</p>
         <a href="/">Return to Hero Archive ↑</a>
       </footer>
+
     </div>
   );
 }

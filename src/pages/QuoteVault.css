@@ -1,0 +1,375 @@
+.quote-vault {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 10% 5%, #7654c82b, transparent 32%),
+    radial-gradient(circle at 90% 75%, #e639501c, transparent 30%),
+    #09090f;
+  color: #f4f1ea;
+  padding: 30px 7%;
+  font-family: Arial, sans-serif;
+}
+
+.quote-back {
+  background: transparent;
+  color: #e8b85b;
+  border: 1px solid #e8b85b66;
+  padding: 12px 20px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.quote-back:hover {
+  background: #e8b85b;
+  color: #09090f;
+}
+
+.quote-header {
+  text-align: center;
+  padding: 65px 0;
+}
+
+.quote-header > span,
+.quote-library-heading span,
+.favorite-section > span {
+  color: #e8b85b;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.quote-header h1 {
+  font-size: clamp(40px, 7vw, 75px);
+  letter-spacing: 5px;
+  margin: 20px 0;
+  color: #f4f1ea;
+}
+
+.quote-header p {
+  color: #9296a5;
+  letter-spacing: 2px;
+}
+
+.quote-header-line {
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(90deg, #7654c8, #e8b85b, #e63950);
+  margin: 30px auto;
+}
+
+.random-quote-section {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #19172a, #151b2b);
+  border: 1px solid #7654c866;
+  border-radius: 15px;
+  box-shadow: 0 15px 45px #0005;
+}
+
+.quote-section-label {
+  color: #e8b85b;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.random-quote-card {
+  padding: 30px 10px;
+}
+
+.random-quote-card h2 {
+  font-size: clamp(22px, 4vw, 35px);
+  max-width: 750px;
+  margin: 20px auto;
+  line-height: 1.5;
+  color: #f4f1ea;
+}
+
+.random-quote-card span {
+  color: #e8b85b;
+  letter-spacing: 2px;
+}
+
+.random-quote-card p {
+  color: #9296a5;
+}
+
+.random-quote-btn {
+  background: linear-gradient(110deg, #7654c8, #a33b65);
+  border: none;
+  padding: 14px 22px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.random-quote-btn:hover {
+  background: #e8b85b;
+  color: #09090f;
+  transform: translateY(-3px);
+}
+
+.quote-library {
+  padding: 75px 0;
+}
+
+.quote-library-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.quote-library-heading h2 {
+  font-size: 35px;
+  margin-top: 10px;
+}
+
+.quote-library-heading > p {
+  color: #9296a5;
+}
+
+.quote-search {
+  width: 100%;
+  padding: 16px;
+  margin: 30px 0 20px;
+  background: #151b2b;
+  border: 1px solid #414052;
+  color: #f4f1ea;
+  box-sizing: border-box;
+  outline: none;
+  border-radius: 7px;
+}
+
+.quote-search:focus {
+  border-color: #e8b85b;
+}
+
+.quote-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.quote-filters button {
+  background: #191b2a;
+  color: #b7b4c2;
+  border: 1px solid #414052;
+  padding: 12px 25px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.25s;
+}
+
+.quote-filters button:hover {
+  border-color: #e8b85b;
+  color: #e8b85b;
+}
+
+.quote-filters button.active {
+  background: #7654c8;
+  color: white;
+  border-color: #a58be8;
+}
+
+.quote-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.quote-card {
+  background: linear-gradient(145deg, #202538, #11111b);
+  border: 1px solid #7654c855;
+  border-radius: 12px;
+  padding: 25px;
+  min-height: 235px;
+  display: flex;
+  flex-direction: column;
+  transition: 0.3s;
+}
+
+.quote-card:hover {
+  transform: translateY(-6px);
+  border-color: #e8b85b;
+  box-shadow: 0 12px 30px #0006;
+}
+
+.quote-card.villain {
+  background: linear-gradient(145deg, #351923, #160e18);
+  border-color: #e6395066;
+}
+
+.quote-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.quote-card-top span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #e8b85b;
+}
+
+.villain .quote-card-top span {
+  color: #ff8495;
+}
+
+.favorite-btn {
+  background: transparent;
+  border: none;
+  color: #9296a5;
+  font-size: 26px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.favorite-btn:hover,
+.favorite-btn.saved {
+  color: #e63950;
+}
+
+.quote-mark {
+  font-size: 55px;
+  color: #a58be8;
+  height: 50px;
+}
+
+.quote-card h3 {
+  font-size: 19px;
+  line-height: 1.6;
+  font-weight: 500;
+  flex-grow: 1;
+  color: #f4f1ea;
+}
+
+.quote-card-bottom {
+  border-top: 1px solid #414052;
+  padding-top: 17px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.quote-card-bottom strong {
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #e8b85b;
+}
+
+.quote-card-bottom span {
+  font-size: 11px;
+  color: #9296a5;
+}
+
+.no-quotes {
+  text-align: center;
+  padding: 50px;
+  color: #ff8495;
+}
+
+.favorite-section {
+  padding: 55px 30px;
+  background: linear-gradient(135deg, #19172a, #151b2b);
+  border: 1px solid #e8b85b55;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.favorite-section h2 {
+  font-size: 30px;
+  margin: 15px 0;
+  color: #e8b85b;
+}
+
+.favorite-section > p {
+  color: #9296a5;
+}
+
+.empty-favorites {
+  margin-top: 30px;
+  padding: 25px;
+  border: 1px dashed #7654c8;
+  color: #b7b4c2;
+}
+
+.favorite-list {
+  margin-top: 30px;
+  display: grid;
+  gap: 15px;
+}
+
+.favorite-item {
+  padding: 20px;
+  background: #11111b;
+  border: 1px solid #414052;
+  border-radius: 8px;
+}
+
+.favorite-item p {
+  font-size: 18px;
+  color: #f4f1ea;
+}
+
+.favorite-item strong {
+  color: #e8b85b;
+}
+
+.favorite-item button {
+  display: block;
+  margin: 15px auto 0;
+  background: transparent;
+  border: 1px solid #e63950;
+  color: #ff8495;
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.favorite-item button:hover {
+  background: #e63950;
+  color: white;
+}
+
+.quote-footer {
+  text-align: center;
+  padding: 50px 0 20px;
+  color: #e8b85b;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.quote-footer span {
+  display: block;
+  color: #9296a5;
+  margin-top: 12px;
+}
+
+@media (max-width: 900px) {
+  .quote-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .quote-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quote-library-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .quote-filters {
+    flex-wrap: wrap;
+  }
+
+  .quote-header h1 {
+    letter-spacing: 2px;
+  }
+}

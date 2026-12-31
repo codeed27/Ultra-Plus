@@ -1,0 +1,393 @@
+.whatif-page {
+  min-height: 100vh;
+  padding: 35px 7%;
+  background:
+    radial-gradient(circle at 10% 15%, #7654c833, transparent 32%),
+    radial-gradient(circle at 90% 75%, #e6395020, transparent 30%),
+    #09090f;
+  color: #f4f1ea;
+  font-family: Arial, sans-serif;
+}
+
+.whatif-back {
+  padding: 12px 20px;
+  background: transparent;
+  border: 1px solid #e8b85b77;
+  color: #e8b85b;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+
+.whatif-back:hover {
+  background: #e8b85b;
+  color: #09090f;
+}
+
+.whatif-header {
+  text-align: center;
+  padding: 75px 10px 65px;
+}
+
+.whatif-label,
+.whatif-header h2 {
+  color: #e8b85b;
+  letter-spacing: 5px;
+}
+
+.whatif-header h1 {
+  font-size: clamp(65px, 11vw, 125px);
+  margin: 15px 0;
+  font-weight: 900;
+  letter-spacing: -5px;
+  color: #f4f1ea;
+}
+
+.whatif-header h1 span {
+  color: #a78bfa;
+}
+
+.whatif-header h2 {
+  font-size: 17px;
+}
+
+.whatif-header > p:last-child {
+  max-width: 620px;
+  margin: 20px auto;
+  color: #9296a5;
+  line-height: 1.8;
+}
+
+.whatif-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 40px;
+  border: 1px solid #7654c877;
+  background: linear-gradient(120deg, #19172a, #151b2b);
+  border-radius: 15px;
+  box-shadow: 0 15px 40px #0005;
+}
+
+.whatif-intro span,
+.whatif-section-heading span {
+  color: #e8b85b;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.whatif-intro h2 {
+  font-size: 27px;
+  margin: 15px 0;
+}
+
+.whatif-intro p {
+  color: #aaa5bb;
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+.whatif-symbol {
+  font-size: 110px;
+  color: #a78bfa;
+  text-shadow: 0 0 30px #7758d8;
+}
+
+.whatif-scenarios {
+  padding: 85px 0;
+}
+
+.whatif-section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.whatif-section-heading h2,
+.whatif-choice-section h2 {
+  font-size: 35px;
+  margin: 15px 0;
+}
+
+.whatif-section-heading p,
+.whatif-choice-section > p {
+  color: #aaa5bb;
+}
+
+.whatif-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.whatif-card {
+  min-height: 240px;
+  padding: 28px;
+  border: 1px solid #49405e;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #202538, #11111b);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.whatif-card:hover {
+  transform: translateY(-6px);
+  border-color: #e8b85b;
+  box-shadow: 0 12px 35px #0008;
+}
+
+.whatif-number {
+  display: block;
+  color: #e8b85b;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.whatif-tag {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #c5b6ff;
+  border: 1px solid #7654c8;
+  padding: 6px 10px;
+  border-radius: 3px;
+}
+
+.whatif-card h3 {
+  font-size: 20px;
+  margin: 25px 0 10px;
+}
+
+.whatif-card p {
+  color: #aaa5bb;
+  line-height: 1.6;
+}
+
+.whatif-card button {
+  background: transparent;
+  color: #e8b85b;
+  border: none;
+  padding: 0;
+  margin-top: 22px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.whatif-card.orange:hover {
+  border-color: #e8b85b;
+}
+
+.whatif-card.red:hover {
+  border-color: #e63950;
+}
+
+.whatif-card.blue:hover {
+  border-color: #65b9e8;
+}
+
+.whatif-card.pink:hover {
+  border-color: #ff7fc4;
+}
+
+.whatif-card.purple:hover {
+  border-color: #a78bfa;
+}
+
+.whatif-card.green:hover {
+  border-color: #64d9a0;
+}
+
+.whatif-overlay {
+  position: fixed;
+  inset: 0;
+  background: #000d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.whatif-modal {
+  width: 100%;
+  max-width: 650px;
+  padding: 40px;
+  background: linear-gradient(145deg, #201a30, #151b2b);
+  border: 1px solid #a78bfa;
+  border-radius: 15px;
+  position: relative;
+  box-shadow: 0 0 50px #7654c844;
+}
+
+.whatif-close {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  background: transparent;
+  color: #e8b85b;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.whatif-modal > span {
+  color: #e8b85b;
+  letter-spacing: 2px;
+  font-size: 11px;
+}
+
+.whatif-modal h2 {
+  margin: 25px 0;
+  line-height: 1.4;
+}
+
+.whatif-modal-description,
+.whatif-outcome p {
+  color: #c1bdce;
+  line-height: 1.8;
+}
+
+.whatif-outcome {
+  margin-top: 30px;
+  padding: 20px;
+  background: #29213d;
+  border-left: 3px solid #e8b85b;
+}
+
+.whatif-outcome h3 {
+  color: #e8b85b;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.whatif-return,
+.whatif-confirm {
+  padding: 13px 20px;
+  margin-top: 25px;
+  background: #7654c8;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.whatif-return:hover,
+.whatif-confirm:hover {
+  background: #e8b85b;
+  color: #09090f;
+}
+
+.whatif-choice-section {
+  text-align: center;
+  padding: 60px 20px;
+  border-top: 1px solid #49405e;
+}
+
+.whatif-choice-section > span {
+  color: #e8b85b;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.whatif-question {
+  max-width: 650px;
+  margin: 35px auto 0;
+  padding: 30px;
+  background: #151b2b;
+  border: 1px solid #7654c877;
+  border-radius: 12px;
+}
+
+.whatif-question h3 {
+  margin-bottom: 25px;
+}
+
+.whatif-question > button:not(.whatif-confirm) {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  margin: 12px 0;
+  background: #202538;
+  border: 1px solid #49405e;
+  color: #f4f1ea;
+  cursor: pointer;
+  text-align: left;
+  transition: 0.2s;
+  border-radius: 6px;
+}
+
+.whatif-question > button:hover,
+.whatif-question > button.chosen {
+  border-color: #e8b85b;
+  background: #302747;
+}
+
+.whatif-result {
+  margin-top: 25px;
+  padding: 20px;
+  background: #29213d;
+  border-left: 3px solid #e63950;
+  text-align: left;
+}
+
+.whatif-result h3 {
+  color: #e8b85b;
+}
+
+.whatif-result p {
+  color: #d0cada;
+  line-height: 1.7;
+}
+
+.whatif-footer {
+  text-align: center;
+  padding: 55px 10px 25px;
+  border-top: 1px solid #49405e;
+}
+
+.whatif-footer h2 {
+  letter-spacing: 4px;
+  color: #e8b85b;
+}
+
+.whatif-footer p {
+  color: #aaa5bb;
+  margin: 15px;
+}
+
+.whatif-footer span {
+  display: block;
+  margin-top: 35px;
+  color: #9296a5;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 700px) {
+  .whatif-page {
+    padding: 25px 5%;
+  }
+
+  .whatif-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .whatif-intro {
+    padding: 25px;
+  }
+
+  .whatif-symbol {
+    font-size: 60px;
+  }
+
+  .whatif-header h1 {
+    letter-spacing: -2px;
+  }
+
+  .whatif-modal {
+    padding: 30px 22px;
+  }
+}

@@ -1,0 +1,434 @@
+/* =========================================
+   HERO ARCHIVE — MEMORY LANE
+   A COLLECTION OF MOMENTS
+========================================= */
+
+.memory-page {
+  min-height: 100vh;
+  padding: 35px 7%;
+  background:
+    radial-gradient(circle at 10% 15%, #368BFF20, transparent 35%),
+    radial-gradient(circle at 90% 55%, #FF405B16, transparent 35%),
+    radial-gradient(circle at 50% 100%, #F5C45112, transparent 40%),
+    #080B14;
+  color: #F1F5FF;
+  font-family: Arial, sans-serif;
+}
+
+/* BACK BUTTON */
+
+.memory-back {
+  padding: 12px 20px;
+  background: #101A30;
+  border: 1px solid #F5C451;
+  color: #F1F5FF;
+  border-radius: 5px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.memory-back:hover {
+  background: #F5C451;
+  color: #080B14;
+  transform: translateX(-4px);
+}
+
+/* HERO */
+
+.memory-hero {
+  text-align: center;
+  padding: 85px 10px 65px;
+}
+
+.memory-hero > span,
+.memory-heading > span {
+  color: #F5C451;
+  font-size: 12px;
+  letter-spacing: 4px;
+}
+
+.memory-hero h1 {
+  font-size: clamp(45px, 8vw, 95px);
+  margin: 25px 0;
+  letter-spacing: -3px;
+}
+
+.memory-hero h1 strong {
+  color: #368BFF;
+  text-shadow: 0 0 25px #368BFF55;
+}
+
+.memory-hero > p {
+  max-width: 650px;
+  margin: auto;
+  color: #91A8CA;
+  line-height: 1.9;
+}
+
+.memory-line {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 45px;
+  color: #F5C451;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+/* INTRO */
+
+.memory-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  background: linear-gradient(120deg, #101A30, #171522);
+  border: 1px solid #F5C45155;
+  border-left: 4px solid #F5C451;
+  border-radius: 10px;
+}
+
+.memory-intro span {
+  color: #F5C451;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.memory-intro h2 {
+  margin: 17px 0;
+  font-size: 28px;
+}
+
+.memory-intro p {
+  max-width: 650px;
+  color: #91A8CA;
+  line-height: 1.8;
+}
+
+.memory-heart {
+  font-size: 100px;
+  color: #FF405B;
+  text-shadow: 0 0 30px #FF405B66;
+}
+
+/* COLLECTION */
+
+.memory-collection {
+  padding: 85px 0;
+}
+
+.memory-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.memory-heading h2 {
+  font-size: 35px;
+  margin-top: 15px;
+}
+
+/* FILTER BUTTONS */
+
+.memory-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.memory-filters button {
+  padding: 11px 17px;
+  background: #101A30;
+  border: 1px solid #34415B;
+  border-radius: 4px;
+  color: #91A8CA;
+  cursor: pointer;
+  font-size: 11px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.memory-filters button:hover,
+.memory-filters button.active {
+  background: #F5C451;
+  border-color: #F5C451;
+  color: #080B14;
+}
+
+/* MEMORY CARDS */
+
+.memory-timeline {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.memory-card {
+  position: relative;
+  padding: 30px;
+  min-height: 320px;
+  background: linear-gradient(145deg, #101A30, #0C111E);
+  border: 1px solid #263C61;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  overflow: hidden;
+}
+
+.memory-card:nth-child(4n + 1) {
+  border-top: 3px solid #368BFF;
+}
+
+.memory-card:nth-child(4n + 2) {
+  border-top: 3px solid #FF405B;
+}
+
+.memory-card:nth-child(4n + 3) {
+  border-top: 3px solid #F5C451;
+}
+
+.memory-card:nth-child(4n + 4) {
+  border-top: 3px solid #91A8CA;
+}
+
+.memory-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 35px #0008;
+  border-color: #F5C451;
+}
+
+.memory-card-number {
+  color: #91A8CA;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.memory-card-icon {
+  position: absolute;
+  right: 25px;
+  top: 25px;
+  font-size: 38px;
+  color: #F5C451;
+}
+
+.memory-card > span {
+  display: inline-block;
+  margin-top: 28px;
+  color: #368BFF;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.memory-card:nth-child(even) > span {
+  color: #FF405B;
+}
+
+.memory-card h3 {
+  margin: 15px 0 10px;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.memory-character {
+  color: #F5C451;
+  font-size: 13px;
+}
+
+.memory-description {
+  color: #91A8CA;
+  line-height: 1.7;
+  font-size: 14px;
+  margin-top: 18px;
+}
+
+.memory-card button {
+  background: transparent;
+  border: none;
+  color: #F5C451;
+  font-weight: bold;
+  margin-top: 22px;
+  padding: 0;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.memory-card button:hover {
+  color: #FF405B;
+}
+
+/* MODAL */
+
+.memory-overlay {
+  position: fixed;
+  inset: 0;
+  background: #000D;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.memory-modal {
+  width: 100%;
+  max-width: 620px;
+  padding: 40px;
+  position: relative;
+  background: linear-gradient(145deg, #14213A, #10121F);
+  border: 1px solid #F5C451;
+  border-radius: 12px;
+  box-shadow: 0 0 45px #F5C45122;
+}
+
+.memory-close {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  background: transparent;
+  border: none;
+  color: #F1F5FF;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.memory-modal > span {
+  color: #F5C451;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.memory-modal-icon {
+  font-size: 55px;
+  color: #FF405B;
+  margin-top: 25px;
+}
+
+.memory-modal h2 {
+  font-size: 25px;
+  margin: 15px 0;
+}
+
+.memory-modal h3 {
+  color: #368BFF;
+  font-size: 14px;
+}
+
+.memory-modal > p {
+  color: #C1CDDD;
+  line-height: 1.8;
+  margin-top: 20px;
+}
+
+/* SIGNIFICANCE BOX */
+
+.memory-significance {
+  padding: 20px;
+  margin-top: 25px;
+  background: #101A30;
+  border-left: 3px solid #F5C451;
+  border-radius: 4px;
+}
+
+.memory-significance span {
+  color: #F5C451;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.memory-significance p {
+  color: #D0DCEB;
+  line-height: 1.7;
+  margin-top: 12px;
+}
+
+.memory-close-button {
+  margin-top: 25px;
+  padding: 13px 20px;
+  background: #368BFF;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.memory-close-button:hover {
+  background: #FF405B;
+}
+
+/* FINAL SECTION */
+
+.memory-final {
+  text-align: center;
+  padding: 75px 15px;
+  border-top: 1px solid #F5C45155;
+  border-bottom: 1px solid #FF405B55;
+}
+
+.memory-final > span {
+  color: #F5C451;
+  letter-spacing: 4px;
+  font-size: 11px;
+}
+
+.memory-final h2 {
+  font-size: clamp(55px, 10vw, 100px);
+  color: #368BFF;
+  margin: 25px 0;
+  text-shadow: 0 0 30px #368BFF55;
+}
+
+.memory-final p {
+  color: #91A8CA;
+  line-height: 1.8;
+}
+
+.memory-final div {
+  margin-top: 35px;
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #FF405B;
+}
+
+/* FOOTER */
+
+.memory-footer {
+  text-align: center;
+  padding: 35px 10px 10px;
+  color: #91A8CA;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+  .memory-page {
+    padding: 25px 5%;
+  }
+
+  .memory-timeline {
+    grid-template-columns: 1fr;
+  }
+
+  .memory-intro {
+    padding: 25px;
+  }
+
+  .memory-heart {
+    font-size: 55px;
+  }
+
+  .memory-line {
+    gap: 10px;
+    font-size: 9px;
+  }
+
+  .memory-modal {
+    padding: 30px 22px;
+  }
+}

@@ -13,7 +13,15 @@ function CharacterCard({ character }) {
         <p><strong>QUIRK:</strong> {character.quirk}</p>
         <p><strong>CLASS:</strong> {character.class}</p>
       </div>
-
+<div className="character-image">
+  <img
+    src={character.image}
+    alt={character.name}
+    onError={(e) => {
+      e.currentTarget.parentElement.style.display = "none";
+    }}
+  />
+</div>
       <span className="character-tag">
         {character.category}
       </span>

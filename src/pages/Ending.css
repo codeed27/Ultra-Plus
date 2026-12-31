@@ -1,0 +1,355 @@
+/* =========================================
+   HERO ARCHIVE — FINAL CHAPTER
+   MULTI-COLOUR MHA THEME
+========================================= */
+
+.ending-page {
+  min-height: 100vh;
+  padding: 30px 7%;
+  color: #F1F5FF;
+  background:
+    radial-gradient(circle at 15% 15%, #368BFF20, transparent 35%),
+    radial-gradient(circle at 85% 35%, #FF405B18, transparent 35%),
+    radial-gradient(circle at 50% 90%, #F5C45112, transparent 35%),
+    #080B14;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* BACK BUTTON */
+
+.ending-back {
+  padding: 12px 22px;
+  color: #F1F5FF;
+  background: #101A30;
+  border: 1px solid #368BFF;
+  border-radius: 5px;
+  cursor: pointer;
+  letter-spacing: 1.5px;
+  transition: 0.3s;
+}
+
+.ending-back:hover {
+  background: #368BFF;
+  box-shadow: 0 0 20px #368BFF66;
+  transform: translateX(-4px);
+}
+
+/* HERO */
+
+.ending-hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.ending-overline {
+  color: #F5C451;
+  letter-spacing: 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.ending-hero h1 {
+  font-size: clamp(45px, 8vw, 100px);
+  line-height: 1.1;
+  margin: 30px 0;
+  letter-spacing: -3px;
+  font-weight: 900;
+}
+
+.ending-hero h1 span {
+  color: #368BFF;
+  text-shadow: 0 0 30px #368BFF66;
+}
+
+.ending-hero > p {
+  color: #91A8CA;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* PLUS ULTRA */
+
+.ending-divider {
+  color: #FF405B;
+  margin: 45px 0 20px;
+  letter-spacing: 5px;
+}
+
+.ending-plus {
+  font-size: clamp(55px, 10vw, 115px);
+  color: #F5C451;
+  letter-spacing: 5px;
+  font-weight: 900;
+  text-shadow:
+    0 0 15px #F5C451,
+    0 0 40px #F5C45177,
+    0 0 80px #FF405B44;
+  animation: endingGlow 3s infinite alternate;
+}
+
+@keyframes endingGlow {
+  from {
+    text-shadow: 0 0 15px #F5C451;
+  }
+
+  to {
+    text-shadow:
+      0 0 25px #F5C451,
+      0 0 65px #FF405B88;
+  }
+}
+
+.ending-subtitle {
+  color: #91A8CA;
+  letter-spacing: 5px;
+  font-size: 11px;
+  margin-top: 10px;
+}
+
+/* TRIBUTE */
+
+.ending-tribute {
+  padding: 90px 0;
+  text-align: center;
+  border-top: 1px solid #368BFF44;
+}
+
+.ending-tribute > span {
+  color: #F5C451;
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+
+.ending-tribute > h2 {
+  font-size: clamp(25px, 4vw, 42px);
+  margin: 22px 0 45px;
+}
+
+/* TRIBUTE CARDS */
+
+.ending-tribute-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  text-align: left;
+}
+
+.ending-tribute-grid > div {
+  position: relative;
+  padding: 35px;
+  background: linear-gradient(140deg, #101A30, #0B1020);
+  border: 1px solid #263C61;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: 0.35s ease;
+}
+
+.ending-tribute-grid > div:nth-child(1) {
+  border-top: 3px solid #368BFF;
+}
+
+.ending-tribute-grid > div:nth-child(2) {
+  border-top: 3px solid #FF405B;
+}
+
+.ending-tribute-grid > div:nth-child(3) {
+  border-top: 3px solid #F5C451;
+}
+
+.ending-tribute-grid > div:nth-child(4) {
+  border-top: 3px solid #368BFF;
+}
+
+.ending-tribute-grid > div:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 35px #0008;
+}
+
+.ending-tribute-grid > div:nth-child(1):hover {
+  border-color: #368BFF;
+}
+
+.ending-tribute-grid > div:nth-child(2):hover {
+  border-color: #FF405B;
+}
+
+.ending-tribute-grid > div:nth-child(3):hover {
+  border-color: #F5C451;
+}
+
+.ending-tribute-grid > div:nth-child(4):hover {
+  border-color: #368BFF;
+}
+
+.ending-tribute-grid span {
+  color: #F5C451;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.ending-tribute-grid h3 {
+  margin: 20px 0 12px;
+  letter-spacing: 2px;
+}
+
+.ending-tribute-grid p {
+  color: #91A8CA;
+  line-height: 1.8;
+}
+
+/* QUOTE */
+
+.ending-quote {
+  padding: 100px 15px;
+  text-align: center;
+  background:
+    linear-gradient(120deg, #101A30, #171020);
+  border-top: 1px solid #FF405B55;
+  border-bottom: 1px solid #F5C45155;
+  border-radius: 8px;
+}
+
+.ending-quote-mark {
+  font-family: Georgia, serif;
+  font-size: 100px;
+  color: #FF405B;
+  height: 75px;
+}
+
+.ending-quote h2 {
+  font-size: clamp(27px, 5vw, 55px);
+  line-height: 1.5;
+  letter-spacing: 2px;
+  margin: 25px 0;
+}
+
+.ending-quote > span {
+  color: #F5C451;
+  letter-spacing: 4px;
+  font-size: 11px;
+}
+
+/* FINAL MESSAGE */
+
+.ending-message {
+  text-align: center;
+  padding: 110px 15px;
+}
+
+.ending-message > span {
+  color: #FF405B;
+  letter-spacing: 4px;
+  font-size: 11px;
+}
+
+.ending-message h2 {
+  font-size: clamp(55px, 9vw, 100px);
+  line-height: 1.1;
+  margin: 30px 0;
+  color: #368BFF;
+  text-shadow:
+    0 0 20px #368BFF55,
+    0 0 50px #FF405B22;
+}
+
+.ending-message p {
+  max-width: 550px;
+  margin: auto;
+  color: #91A8CA;
+  line-height: 2;
+}
+
+.ending-message h3 {
+  font-size: 35px;
+  letter-spacing: 5px;
+  margin: 35px 0;
+  color: #F5C451;
+}
+
+/* FINAL BUTTON */
+
+.ending-message button {
+  padding: 17px 30px;
+  color: #F1F5FF;
+  background: linear-gradient(110deg, #368BFF, #1856B5);
+  border: 1px solid #F5C451;
+  border-radius: 5px;
+  cursor: pointer;
+  letter-spacing: 2px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.ending-message button:hover {
+  background: linear-gradient(110deg, #FF405B, #B51D3B);
+  transform: translateY(-4px);
+  box-shadow: 0 0 25px #FF405B66;
+}
+
+/* FOOTER */
+
+.ending-footer {
+  padding: 45px 10px 20px;
+  text-align: center;
+  border-top: 1px solid #368BFF44;
+}
+
+.ending-footer h2 {
+  letter-spacing: 5px;
+  color: #F5C451;
+}
+
+.ending-footer p {
+  color: #91A8CA;
+  margin: 18px 0;
+}
+
+.ending-footer div {
+  color: #FF405B;
+  letter-spacing: 4px;
+  margin: 30px 0;
+}
+
+.ending-footer > span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #91A8CA;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+  .ending-page {
+    padding: 20px 5%;
+  }
+
+  .ending-tribute-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ending-hero {
+    min-height: 75vh;
+  }
+
+  .ending-hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .ending-plus {
+    letter-spacing: 1px;
+  }
+
+  .ending-quote {
+    padding: 70px 15px;
+  }
+
+  .ending-tribute-grid > div {
+    padding: 25px;
+  }
+}

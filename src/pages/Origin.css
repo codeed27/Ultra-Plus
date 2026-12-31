@@ -1,0 +1,499 @@
+/* =========================================
+   HERO ARCHIVE — ORIGIN FILES
+   ONE FOR ALL vs ALL FOR ONE
+========================================= */
+
+.origin-page {
+  min-height: 100vh;
+  padding: 35px 6%;
+  background:
+    radial-gradient(circle at 10% 15%, #368BFF1A, transparent 35%),
+    radial-gradient(circle at 90% 30%, #FF405B18, transparent 35%),
+    #080B14;
+  color: #F1F5FF;
+  font-family: Arial, sans-serif;
+}
+
+/* BACK BUTTON */
+
+.origin-back {
+  padding: 12px 20px;
+  color: #F5C451;
+  background: #101A30;
+  border: 1px solid #F5C451;
+  border-radius: 4px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.origin-back:hover {
+  background: #F5C451;
+  color: #080B14;
+  transform: translateX(-4px);
+}
+
+/* HERO */
+
+.origin-hero {
+  text-align: center;
+  padding: 90px 10px;
+  border-bottom: 1px solid #F5C45144;
+}
+
+.origin-label {
+  color: #FF405B;
+  letter-spacing: 4px;
+  font-size: 11px;
+}
+
+.origin-hero h1 {
+  font-size: clamp(45px, 8vw, 95px);
+  margin: 25px 0;
+}
+
+.origin-hero h1 span {
+  color: #F5C451;
+  text-shadow: 0 0 25px #F5C45144;
+}
+
+.origin-hero > p {
+  color: #91A8CA;
+  letter-spacing: 3px;
+  font-size: 11px;
+  line-height: 2;
+}
+
+.origin-warning {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 12px 18px;
+  color: #FF405B;
+  border: 1px solid #FF405B;
+  background: #FF405B0D;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* QUIRK CARDS */
+
+.origin-quirks {
+  max-width: 1100px;
+  margin: 65px auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.origin-quirk-card {
+  min-height: 260px;
+  padding: 35px;
+  text-align: left;
+  color: #F1F5FF;
+  background: linear-gradient(145deg, #14243A, #101321);
+  border: 1px solid #34415B;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.origin-quirk-card:hover,
+.origin-quirk-card.active {
+  transform: translateY(-5px);
+}
+
+/* ONE FOR ALL */
+
+.ofa-card {
+  border-top: 3px solid #F5C451;
+}
+
+.ofa-card.active {
+  border-color: #F5C451;
+  box-shadow: 0 0 30px #F5C45122;
+}
+
+.ofa-card h2 {
+  color: #F5C451;
+}
+
+/* ALL FOR ONE */
+
+.afo-card {
+  border-top: 3px solid #FF405B;
+}
+
+.afo-card.active {
+  border-color: #FF405B;
+  box-shadow: 0 0 30px #FF405B33;
+}
+
+.afo-card h2 {
+  color: #FF405B;
+}
+
+.quirk-index {
+  color: #91A8CA;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.origin-quirk-card h2 {
+  font-size: 35px;
+  margin: 30px 0 15px;
+}
+
+.origin-quirk-card p {
+  color: #91A8CA;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.quirk-explore {
+  display: block;
+  margin-top: 30px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #368BFF;
+}
+
+/* INFORMATION */
+
+.origin-information {
+  max-width: 950px;
+  margin: 80px auto;
+  padding: 45px;
+  background: linear-gradient(135deg, #101A30, #171522);
+  border-left: 4px solid #F5C451;
+  border-radius: 5px;
+}
+
+.origin-section-label {
+  color: #FF405B;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.origin-information h2 {
+  margin: 20px 0;
+  font-size: clamp(24px, 4vw, 35px);
+  color: #F5C451;
+}
+
+.origin-information > p {
+  color: #BAC8DF;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 15px 0;
+}
+
+.origin-fact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.origin-fact-grid div {
+  padding: 20px;
+  background: #080B14;
+  border: 1px solid #34415B;
+  border-radius: 5px;
+  overflow-wrap: anywhere;
+  transition: 0.3s;
+}
+
+.origin-fact-grid div:hover {
+  border-color: #F5C451;
+  transform: translateY(-4px);
+}
+
+.origin-fact-grid span {
+  color: #FF405B;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.origin-fact-grid h3 {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #F1F5FF;
+}
+
+/* TIMELINE */
+
+.origin-timeline {
+  max-width: 900px;
+  margin: 100px auto;
+}
+
+.origin-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.origin-heading > span {
+  color: #F5C451;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.origin-heading h2 {
+  font-size: clamp(28px, 5vw, 45px);
+  margin: 20px 0;
+  color: #368BFF;
+}
+
+.origin-heading p {
+  color: #91A8CA;
+  font-size: 13px;
+}
+
+.timeline-list {
+  border-left: 2px solid #F5C451;
+  margin-left: 20px;
+}
+
+.timeline-item {
+  position: relative;
+  padding: 0 0 50px 40px;
+}
+
+.timeline-marker {
+  position: absolute;
+  left: -20px;
+  top: 0;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #101A30;
+  border: 1px solid #F5C451;
+  color: #F5C451;
+  font-size: 11px;
+}
+
+.timeline-item:nth-child(even) .timeline-marker {
+  border-color: #FF405B;
+  color: #FF405B;
+}
+
+.timeline-content {
+  padding: 20px;
+  background: #101A30;
+  border: 1px solid #34415B;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.timeline-content:hover {
+  border-color: #368BFF;
+  transform: translateX(5px);
+}
+
+.timeline-content > span {
+  color: #FF405B;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.timeline-content h3 {
+  margin: 15px 0;
+  font-size: 20px;
+}
+
+.timeline-content p {
+  color: #91A8CA;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* SUCCESSORS */
+
+.successors-section {
+  margin: 100px auto;
+}
+
+.successor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.successor-card {
+  position: relative;
+  padding: 25px;
+  min-width: 0;
+  text-align: center;
+  color: #F1F5FF;
+  background: linear-gradient(145deg, #14243A, #101321);
+  border: 1px solid #34415B;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.successor-card:hover {
+  transform: translateY(-6px);
+  border-color: #F5C451;
+  box-shadow: 0 12px 30px #0006;
+}
+
+.successor-number {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  color: #FF405B;
+  font-size: 11px;
+}
+
+.successor-symbol {
+  width: 75px;
+  height: 75px;
+  margin: 20px auto;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #1B2C49;
+  border: 1px solid #368BFF;
+  color: #F5C451;
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.successor-title {
+  color: #F5C451;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.successor-card h3 {
+  margin: 15px 0;
+  font-size: 17px;
+}
+
+.successor-card p {
+  color: #91A8CA;
+  font-size: 11px;
+}
+
+.successor-card small {
+  display: block;
+  margin-top: 25px;
+  color: #368BFF;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+/* PROFILE MODAL */
+
+.origin-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #000D;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.origin-modal-content {
+  position: relative;
+  width: min(450px, 100%);
+  padding: 40px;
+  background: linear-gradient(145deg, #14243A, #101321);
+  border: 1px solid #F5C451;
+  border-radius: 8px;
+  box-shadow: 0 0 35px #F5C45122;
+}
+
+.origin-modal-content > span {
+  color: #FF405B;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.origin-modal-content h2 {
+  margin: 25px 0 15px;
+}
+
+.origin-modal-content h3 {
+  color: #F5C451;
+  font-size: 14px;
+}
+
+.origin-modal-content p {
+  margin-top: 25px;
+  color: #BAC8DF;
+  line-height: 1.8;
+  font-size: 13px;
+}
+
+.origin-close {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  padding: 8px 12px;
+  color: white;
+  background: #FF405B;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.origin-close:hover {
+  background: #C92340;
+}
+
+/* FOOTER */
+
+.origin-footer {
+  text-align: center;
+  padding: 35px 10px;
+  margin-top: 80px;
+  border-top: 1px solid #F5C45144;
+  color: #91A8CA;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 750px) {
+  .origin-quirks {
+    grid-template-columns: 1fr;
+  }
+
+  .successor-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .origin-fact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 450px) {
+  .origin-page {
+    padding: 20px 4%;
+  }
+
+  .successor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .origin-information {
+    padding: 25px;
+  }
+
+  .origin-hero {
+    padding: 65px 5px;
+  }
+
+  .timeline-item {
+    padding-left: 30px;
+  }
+}

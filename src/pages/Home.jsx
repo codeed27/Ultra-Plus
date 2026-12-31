@@ -1,9 +1,85 @@
 import { useState } from "react";
 import characters from "../data/characters";
-import CharacterCard from "../components/CharacterCard";
 
-function Home({ onOpenMusic, onOpenCharacters }) {
-
+const featuredCharacters = [
+  {
+    id: 1,
+    name: "IZUKU MIDORIYA",
+    alias: "DEKU",
+    quirk: "One For All",
+    category: "HERO",
+    image: "/deku3.jpg",
+    power: 95,
+    speed: 85,
+    technique: 92
+  },
+  {
+    id: 2,
+    name: "ALL MIGHT",
+    alias: "Symbol of Peace",
+    quirk: "One For All",
+    category: "HERO",
+    image: "/allmight.jpg",
+    power: 100,
+    speed: 95,
+    technique: 90
+  },
+  {
+    id: 3,
+    name: "KATSUKI BAKUGO",
+    alias: "Great Explosion Murder God Dynamight",
+    quirk: "Explosion",
+    category: "HERO",
+    image: "/baku.jpg",
+    power: 96,
+    speed: 94,
+    technique: 90
+  },
+  {
+    id: 4,
+    name: "SHOTO TODOROKI",
+    alias: "Shoto",
+    quirk: "Half-Cold Half-Hot",
+    category: "HERO",
+    image: "/shoto.jpg",
+    power: 93,
+    speed: 85,
+    technique: 95
+  },
+  {
+    id: 5,
+    name: "OCHACO URARAKA",
+    alias: "Uravity",
+    quirk: "Zero Gravity",
+    category: "HERO",
+    image: "/ochacho.jpg",
+    power: 80,
+    speed: 85,
+    technique: 88
+  },
+  {
+    id: 6,
+    name: "TOMURA SHIGARAKI",
+    alias: "Shigaraki",
+    quirk: "Decay",
+    category: "VILLAIN",
+    image: "/ts.png",
+    power: 99,
+    speed: 90,
+    technique: 95
+  }
+];
+function Home({
+  onOpenMusic,
+  onOpenCharacters,
+  onOpenQuiz,
+  onOpenOrigin,
+  onOpenQuoteVault,
+  onOpenWhatIf,
+  onOpenMemoryLane,
+  onOpenEnding
+}) {
+ 
     const [quirkName, setQuirkName] = useState("");
 const [quirkType, setQuirkType] = useState("Emitter");
 const [ability, setAbility] = useState("");
@@ -20,8 +96,9 @@ const [filter, setFilter] = useState("All");
 const filteredCharacters = characters.filter((character) => {
   const matchesSearch =
     character.name.toLowerCase().includes(search.toLowerCase()) ||
-    character.heroName.toLowerCase().includes(search.toLowerCase());
-
+    (character.heroName || character.alias || "")
+  .toLowerCase()
+  .includes(search.toLowerCase());
   const matchesFilter =
     filter === "All" || character.category === filter;
 
@@ -30,88 +107,229 @@ const filteredCharacters = characters.filter((character) => {
   return (
     <div className="home">
 
-      <nav className="navbar">
-        <h2>HERO ARCHIVE</h2>
+      
 
-        <div className="nav-links">
-  <a href="#home">Home</a>
-  <a href="#characters">Characters</a>
-  <a href="#quirks">Quirk Lab</a>
-  <a href="#quiz">Quiz</a>
+ <section className="hero-section" id="home">
 
-  <button onClick={onOpenMusic} className="music-nav-btn">
-    🎵 Music Universe
-  </button>
-  <button
-  onClick={onOpenCharacters}
-  className="music-nav-btn"
->
-  ⚡ Full Character Archive
-</button>
-</div>
-      </nav>
+  <div className="hero-content">
 
-      <section className="hero-section" id="home">
-        <p className="subtitle">
-          WELCOME TO THE WORLD OF HEROES
-        </p>
+    <p className="subtitle">
+      WELCOME TO THE WORLD OF HEROES
+    </p>
 
-        <h1>
-          MY HERO
-          <span> ACADEMIA</span>
-        </h1>
+    <h1>
+      MY HERO
+      <span> ACADEMIA</span>
+    </h1>
 
-        <p className="description">
-          Discover your favourite heroes, explore their quirks,
-          and create your own hero identity.
-        </p>
+    <p className="description">
+      Discover your favourite heroes, explore their quirks,
+      and create your own hero identity.
+    </p>
 
-        <a className="explore-button" href="#characters">
-          EXPLORE THE UNIVERSE →
-        </a>
-      </section>
+    <a className="explore-button" href="#characters">
+      EXPLORE THE UNIVERSE →
+    </a>
 
+  </div>
+
+  
+
+</section>
+{/* THE ORIGIN FILES SECTION */}
+
+<section className="origin-preview">
+
+  <div className="origin-preview-content">
+
+    <span className="origin-label">
+      CLASSIFIED INFORMATION • U.A. DATABASE
+    </span>
+
+    <h2>THE ORIGIN FILES</h2>
+
+    <p>
+      The legacy of One For All.
+      The darkness of All For One.
+      Discover the history behind the greatest
+      power struggle in hero society.
+    </p>
+
+    <button
+      className="origin-explore-btn"
+      onClick={onOpenOrigin}
+    >
+      UNLOCK CLASSIFIED RECORDS →
+    </button>
+
+  </div>
+
+  <div className="origin-preview-symbol">
+    OFA <span>VS</span> AFO
+  </div>
+
+
+
+</section>
       <section className="character-section" id="characters">
 
-        <p>MEET YOUR FAVOURITE HEROES</p>
+  <p className="character-subtitle">
+    CHOOSE YOUR SIDE
+  </p>
 
-        <h2>THE HERO DATABASE</h2>
+  <h2>CHARACTER SELECT</h2>
 
-        <div className="character-controls">
+  <p className="character-intro">
+    SELECT YOUR FAVOURITE CHARACTER FROM THE WORLD OF HEROES.
+  </p>
 
-  <input
-    type="text"
-    placeholder="Search your favourite hero..."
-    value={search}
-    onChange={(e) => setSearch(e.target.value)}
+  <div className="featured-grid">
+
+    {featuredCharacters.map((character, index) => (
+
+      <div className="featured-card" key={character.id}>
+
+        <div className="featured-number">
+          PLAYER 0{index + 1}
+        </div>
+
+        <div className="featured-image">
+  <img
+    src={character.image}
+    alt={character.name}
+    key={character.image}
   />
-
-  <select
-    value={filter}
-    onChange={(e) => setFilter(e.target.value)}
-  >
-    <option value="All">All Characters</option>
-    <option value="Student">Students</option>
-    <option value="Hero">Pro Heroes</option>
-    <option value="Villain">Villains</option>
-  </select>
-
 </div>
 
-<div className="character-grid">
-  {filteredCharacters.map((character) => (
-    <CharacterCard
-      key={character.id}
-      character={character}
-    />
-  ))}
-</div>
+        <div className="featured-details">
 
-{filteredCharacters.length === 0 && (
-  <p className="no-results">No characters found!</p>
-)}
+          <span className="featured-category">
+            {character.category}
+          </span>
 
-      </section>
+          <h3>{character.name}</h3>
+
+          <p className="featured-alias">
+            {character.alias}
+          </p>
+
+          <p className="featured-quirk">
+            QUIRK: {character.quirk}
+          </p>
+
+          <div className="character-stats">
+
+            <div>
+              <span>POWER</span>
+              <div className="stat-track">
+                <div style={{ width: `${character.power}%` }} />
+              </div>
+            </div>
+
+            <div>
+              <span>SPEED</span>
+              <div className="stat-track">
+                <div style={{ width: `${character.speed}%` }} />
+              </div>
+            </div>
+
+            <div>
+              <span>TECHNIQUE</span>
+              <div className="stat-track">
+                <div style={{ width: `${character.technique}%` }} />
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    ))}
+
+  </div>
+
+  <div className="explore-archive">
+
+    <p>THERE IS MORE BEYOND THE MAIN SIX.</p>
+
+    <h2>EXPLORE THE MHA UNIVERSE</h2>
+
+    <p>
+      Discover U.A. students, professional heroes,
+      legendary villains, teachers and many more.
+    </p>
+
+    <button onClick={onOpenCharacters}>
+      EXPLORE ALL CHARACTERS →
+    </button>
+
+  </div>
+
+</section>
+
+{/* SPECIAL ARCHIVE FEATURES */}
+
+<section className="special-features">
+
+  <p className="subtitle">EXPLORE BEYOND THE KNOWN UNIVERSE</p>
+
+  <h2>THE ARCHIVE EXPERIENCE</h2>
+
+  <p className="special-intro">
+    Discover forgotten words, alternate realities
+    and unforgettable moments from the world of heroes.
+  </p>
+
+  <div className="special-features-grid">
+
+    <div className="special-feature-card quote-feature">
+      <span className="feature-number">01 / CLASSIFIED</span>
+      <div className="feature-icon">❝</div>
+      <h3>THE QUOTE VAULT</h3>
+      <p>
+        Words that inspired heroes.
+        Words that terrified villains.
+        Explore unforgettable dialogues.
+      </p>
+      <button onClick={onOpenQuoteVault}>
+        OPEN QUOTE VAULT →
+      </button>
+    </div>
+
+    <div className="special-feature-card whatif-feature">
+      <span className="feature-number">02 / ALTERNATE REALITY</span>
+      <div className="feature-icon">∞</div>
+      <h3>WHAT IF...?</h3>
+      <p>
+        What if the past had changed?
+        Enter alternate realities where anything
+        could have happened.
+      </p>
+      <button onClick={onOpenWhatIf}>
+        EXPLORE ALTERNATE WORLDS →
+      </button>
+    </div>
+
+    <div className="special-feature-card memory-feature">
+      <span className="feature-number">03 / ARCHIVED MEMORIES</span>
+      <div className="feature-icon">⏳</div>
+      <h3>MEMORY LANE</h3>
+      <p>
+        Relive the battles, friendships,
+        sacrifices and turning points
+        that shaped the world of heroes.
+      </p>
+      <button onClick={onOpenMemoryLane}>
+        REVISIT THE MEMORIES →
+      </button>
+    </div>
+
+  </div>
+
+</section>
+
 <section className="quirk-lab" id="quirks">
 
   <p className="subtitle">U.A. SPECIAL DEVELOPMENT DIVISION</p>
@@ -328,8 +546,32 @@ const filteredCharacters = characters.filter((character) => {
 
     </div>
 
-  )}
+  )} 
+  <div
+  className="feature-card ending-feature"
+  onClick={onOpenEnding}
+>
+  <img
+    src="/deku7.jpg"
+    alt="My Hero Academia"
+    className="ending-background"
+  />
 
+  <div className="ending-overlay">
+
+    <span>✦ THE FINAL CHAPTER</span>
+
+    <h3>BEYOND PLUS ULTRA</h3>
+
+    <p>
+      Every hero has a story. Discover the final chapter
+      of the Hero Archive.
+    </p>
+
+    <button>ENTER THE ENDING ↗</button>
+
+  </div>
+</div>
 </section>
     </div>
   );
